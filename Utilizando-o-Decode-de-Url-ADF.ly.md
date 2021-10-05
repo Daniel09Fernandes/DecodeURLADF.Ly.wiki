@@ -1,5 +1,3 @@
-Welcome to the DecodeURLADF.Ly wiki!
-
 Para utilizar o Decode, 
 
 siga os passos, ao cair na pagina do ADF.ly 
